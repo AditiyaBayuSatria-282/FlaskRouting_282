@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flask and SQLite</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 50px; }
+        h1 { font-size: 36px; margin-bottom: 20px; }
+        button { padding: 10px 20px; margin: 5px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h1>Build Web App Using Flask and SQLite</h1>
+    <button onclick="window.location.href='{{ url_for('join') }}'">Fill form to get updates</button>
+    <button onclick="window.location.href='{{ url_for('participants') }}'">Check participant list</button>
+    <p style="text-align: center; color: gray; font-style: italic;">Home Page of App</p>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Participants</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 50px; }
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid black; padding: 12px; text-align: left; }
+        th { background-color: #f0f0f0; }
+    </style>
+</head>
+<body>
+    <h2>For route: http://127.0.0.1:5000/participants</h2>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>City</th>
+                <th>Country</th>
+                <th>Phone Number</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% if data %}
+                {% for row in data %}
+                <tr>
+                    <td>{{ row[0] }}</td>
+                    <td>{{ row[1] }}</td>
+                    <td>{{ row[2] }}</td>
+                    <td>{{ row[3] }}</td>
+                    <td>{{ row[4] }}</td>
+                </tr>
+                {% endfor %}
+            {% else %}
+                <tr>
+                    <td colspan="5">No participants yet</td>
+                </tr>
+            {% endif %}
+        </tbody>
+    </table>
+    
+    <p style="text-align: center; color: gray; font-style: italic;">List of Participants</p>
+</body>
+</html>
+```
+
+---
+
+## **CARA 2: TIDAK MENGGUNAKAN TEMPLATE (HTML di Python)**
+
+**Struktur Folder:**
+```
+project/
+├── app.py          ← hanya 1 file
+└── database.db
